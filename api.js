@@ -15,7 +15,7 @@ const server = http.createServer((req, res) => {
     }));
     return;
   }
-
+  
   res.statusCode = 404;
   res.end(JSON.stringify({
     status: 'error',
